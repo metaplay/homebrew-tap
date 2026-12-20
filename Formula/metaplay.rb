@@ -5,20 +5,20 @@
 class Metaplay < Formula
   desc "CLI tool to manage the Metaplay SDK in game projects, make cloud deployments, and more."
   homepage "https://www.metaplay.io/"
-  version "1.28.0"
+  version "1.29.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/metaplay/cli/releases/download/1.28.0/MetaplayCLI_Darwin_x86_64.tar.gz"
-      sha256 "b0b8547ee37445dd29b2a8f64d8f8659b2e1e96311475df2d5a29388fc982c07"
+      url "https://github.com/metaplay/cli/releases/download/1.29.0/MetaplayCLI_Darwin_x86_64.tar.gz"
+      sha256 "16a077c3ca48625cb35b13b1e939d1d27db0a3da7b57c445d0e6d2f7ba332081"
 
       define_method(:install) do
         bin.install "metaplay"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/metaplay/cli/releases/download/1.28.0/MetaplayCLI_Darwin_arm64.tar.gz"
-      sha256 "c36d8f755f992ce8e7293cd1b55ce291a978d77b7dc3eac2490ad64045583d58"
+      url "https://github.com/metaplay/cli/releases/download/1.29.0/MetaplayCLI_Darwin_arm64.tar.gz"
+      sha256 "e811190272ae4af2ccd8ea60701879ca5807611a49cfc027cb943b5763842e2f"
 
       define_method(:install) do
         bin.install "metaplay"
@@ -28,15 +28,15 @@ class Metaplay < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/metaplay/cli/releases/download/1.28.0/MetaplayCLI_Linux_x86_64.tar.gz"
-      sha256 "48659d0ef2f549319b201febd470cd381ee7e1cbbc17c8378f18ae01e8e4cc35"
+      url "https://github.com/metaplay/cli/releases/download/1.29.0/MetaplayCLI_Linux_x86_64.tar.gz"
+      sha256 "5a37c22cf33629091ece6c72c6c19b79e26730a571cdbda815807bc12d1c14c7"
       define_method(:install) do
         bin.install "metaplay"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/metaplay/cli/releases/download/1.28.0/MetaplayCLI_Linux_arm64.tar.gz"
-      sha256 "66fba2d900f30e9e4d98a767bb142702689a83d03d7e476b372cea74b1efe7b1"
+      url "https://github.com/metaplay/cli/releases/download/1.29.0/MetaplayCLI_Linux_arm64.tar.gz"
+      sha256 "7b94e7510f980febb5c3262f4e0069efd73f6a4ee4dba5fc298561a77e0e3657"
       define_method(:install) do
         bin.install "metaplay"
       end
